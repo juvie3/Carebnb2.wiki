@@ -1,4 +1,4 @@
-
+- Currently working routes: all user authentications and authorizations, Spots (CRUD), and Reviews (CRD) -
 
 ## API Documentation
 
